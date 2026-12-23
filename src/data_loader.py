@@ -2,10 +2,12 @@ import logging
 from pathlib import Path
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_core.documents import Document
+from rich import print
 
 
 # Configure logging
 logger = logging.getLogger(__name__)
+print(f"[blue]Data loader module imported/executed successfully... [/blue]")      
 
 def load_documents(file_path: str | Path) -> list[Document]:
     """
@@ -55,4 +57,4 @@ def load_documents(file_path: str | Path) -> list[Document]:
         logger.exception("Failed to load PDF: %s", file_path)
         raise RuntimeError(
             f"Unable to load PDF: {file_path}"
-        ) from exc
+        ) from exc       

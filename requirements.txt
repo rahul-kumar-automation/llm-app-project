@@ -6,3 +6,4 @@ pypdf== 7.4.2
 faiss-cpu==1.16.1
 langchain-core==1.9.6
 rich==15.0.0
+langchain-text-splitters
